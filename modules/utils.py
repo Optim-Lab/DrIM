@@ -51,6 +51,6 @@ def get_frequency(
 
         if gt.keys() != synth.keys():
             raise ValueError(f"Invalid features. {gt.keys()}. syn = {synth.keys()}")
-        res[col] = (list(gt.values()), list(synth.values()))
+        res[col] = (list(gt.values()), [synth[val] for val in gt])
 
     return res
